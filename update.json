@@ -1,12 +1,12 @@
 {
-  "versionCode": 150,
-  "apk": "https://raw.githubusercontent.com/A3DULLEH/ELKOOMY/refs/heads/AK/app.apk?v=150",
-  "apkSize": "594859",
+  "versionCode": 168,
+  "apk": "https://raw.githubusercontent.com/A3DULLEH/ELKOOMY/refs/heads/AK/app.apk?v=168",
+  "apkSize": "1217451",
   "title": "تحديث إجباري متاح",
-  "message": "حدث الان",
+  "message": "حل مشكله الصوت",
   "changes": [
-    "تم اضافه كدذا وكذا",
-    "تم عمل باتش للحمايه"
+    "تم تحسين التطبيق",
+    "تم اصلاح البوصله"
   ],
   "button": "تحديث الآن",
   "force": true
