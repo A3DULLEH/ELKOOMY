@@ -3,9 +3,10 @@
   "apk": "https://raw.githubusercontent.com/A3DULLEH/ELKOOMY/refs/heads/AK/app.apk?v=151",
   "apkSize": "594859",
   "title": "تحديث إجباري متاح",
-  "message": "تحديث جديد",
+  "message": "حدث الان",
   "changes": [
-    "تحديث جديد"
+    "تم اضافه كدذا وكذا",
+    "تم عمل باتش للحمايه"
   ],
   "button": "تحديث الآن",
   "force": true
