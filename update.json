@@ -1,13 +1,11 @@
 {
-  "versionCode": 181,
-  "apk": "https://raw.githubusercontent.com/A3DULLEH/ELKOOMY/refs/heads/AK/app.apk?v=181",
-  "apkSize": "1221547",
+  "versionCode": 191,
+  "apk": "https://raw.githubusercontent.com/A3DULLEH/ELKOOMY/refs/heads/AK/app.apk?v=191",
+  "apkSize": "1222661",
   "title": "تحديث إجباري متاح",
-  "message": "تحديث إجباري متاح",
+  "message": "اصلاح الوقت",
   "changes": [
-    "تم تحسين التطبيق",
-    "تم اصلاح البوصله",
-    "تم اصلاح جميع المشاكل"
+    "اصلاحات"
   ],
   "button": "تحديث الآن",
   "force": true
