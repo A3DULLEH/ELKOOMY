@@ -1,13 +1,12 @@
 {
-  "versionCode": 139,
-  "apk": "https://raw.githubusercontent.com/A3DULLEH/ELKOOMY/AK/app.apk",
+  "versionCode": 141,
+  "apk": "https://raw.githubusercontent.com/A3DULLEH/ELKOOMY/refs/heads/AK/app.apk",
   "apkSize": "590763",
+  "notes": "تحديث جديد حصري",
   "title": "تحديث إجباري متاح",
-  "message": "مفيش تحديث وهمي — المقارنة برقم النسخة الحقيقي.",
+  "message": "تحديث جديد حصري",
   "changes": [
-    "التطبيق بيقرأ رقم نسخته الحقيقي من النظام",
-    "مفيش تنبيه تحديث وانت محدّث",
-    "التحديث الإجباري شغال صح"
+    "تحديث جديد حصري"
   ],
   "button": "تحديث الآن",
   "force": true
