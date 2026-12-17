@@ -1,12 +1,12 @@
 {
-  "versionCode": 147,
+  "versionCode": 149,
   "apk": "https://raw.githubusercontent.com/A3DULLEH/ELKOOMY/refs/heads/AK/app.apk",
   "apkSize": "594859",
-  "notes": "تم التحديث",
+  "notes": "تحديث جديد",
   "title": "تحديث إجباري متاح",
-  "message": "تم التحديث",
+  "message": "تحديث جديد",
   "changes": [
-    "تم التحديث"
+    "تحديث جديد"
   ],
   "button": "تحديث الآن",
   "force": true
