@@ -1,0 +1,14 @@
+{
+  "versionCode": 135,
+  "apk": "https://raw.githubusercontent.com/A3DULLEH/ELKOOMY/AK/app.apk",
+  "apkSize": "590763",
+  "title": "تحديث إجباري متاح",
+  "message": "إصلاح: آخر الصفحة بقى ظاهر كامل.",
+  "changes": [
+    "إصلاح اختفاء آخر الصفحة تحت شريط التنقل",
+    "مساحة سفلية مناسبة",
+    "كل الميزات زي ما هي"
+  ],
+  "button": "تحديث الآن",
+  "force": true
+}
