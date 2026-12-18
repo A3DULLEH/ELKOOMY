@@ -1,7 +1,7 @@
 {
   "disabled": false,
   "notes": "",
-  "css": "",
+  "css": "body{background:linear-gradient(180deg,#0A1B2A,#04101A)}",
   "occasions": [],
-  "ts": "2026-12-18T01:31:14.277Z"
+  "ts": "2026-12-18T08:55:20.942Z"
 }
